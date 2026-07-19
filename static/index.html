@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Javad Bala</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">N</div>
+
+                <div>
+                    <h1>Javad seksi</h1>
+                    <p>AI Assistant</p>
+                </div>
+            </div>
+
+            <button id="new-chat-button" class="new-chat-button" type="button">
+                <span class="new-chat-icon">+</span>
+                New chat
+            </button>
+
+            <p class="section-label">Conversations</p>
+
+            <div id="chat-list" class="chat-list"></div>
+
+            <div class="sidebar-footer">
+                <span class="status-dot"></span>
+                API connected
+            </div>
+        </aside>
+
+        <main class="chat-area">
+            <header class="chat-header">
+                <div>
+                    <p class="header-label">Current conversation</p>
+
+                    <h2 id="current-chat-title">
+                        New Chat
+                    </h2>
+                </div>
+            </header>
+
+            <section id="messages" class="messages"></section>
+
+            <div class="composer-wrapper">
+                <form id="message-form" class="message-form">
+                    <textarea id="message-input" placeholder="Message Nova..." rows="1" maxlength="10000"
+                        required></textarea>
+
+                    <button id="send-button" class="send-button" type="submit" aria-label="Send message">
+                        ➤
+                    </button>
+                </form>
+
+                <p class="composer-hint">
+                    Press Enter to send · Shift + Enter for a new line
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
